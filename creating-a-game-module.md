@@ -30,11 +30,11 @@ templateUrl: "/ng-modules/mainMenu/mainMenu.html"
 module.exports = angular.module('main-menu').name;
 
 // now:
-var app = angular.module('main-menu', []);
+var app = angular.module('you-win', []);
 ...
 templateUrl: "/ng-modules/youWin/youWin.html"
 ...
-module.exports = angular.module('main-menu').name;
+module.exports = angular.module('you-win').name;
 ```
 
 This sets up a new angular module, and connects your new template to the directive.
