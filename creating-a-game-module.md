@@ -2,7 +2,7 @@ The game is divided into sections in the /ng-modules/ directory. I'm currently c
 
 I know this sounds like things are way overcomplicated, but I think the benefit of being able to segment out game sections for development is worth it in this case, so hang in there and I think you'll learn to like it.
 
-The way this all fits together is a bit odd, so I'm going to walk through the steps of creating a new game "module". Our example module will be the "youWin" module, which shows the "you win" screen.
+The way this all fits together is a bit odd, so I'm going to walk through the steps of creating a new game "module". Our example module will be the "youWin" module, which shows the "you win" screen. I'll include code snippets here, but for a prettier diff of the changes view [this commit](https://github.com/7yl4r/the-oregon-trajectory/commit/cc275b82ae85218798e6b955d3b08bb876d0a905).
 
 ## 1. copy a simple existing module into new dir
 Create a new directory in ng-modules for your module. To get started It's easiest to copy an existing module as a boilerplate. (TODO: add a real boilerplate module) For now, let's copy the contents of "./ng-modules/mainMenu" into our new directory "./ng-modules/youWin".
