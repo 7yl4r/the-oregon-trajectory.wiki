@@ -5,7 +5,7 @@ I know this sounds like things are way overcomplicated, but I think the benefit 
 # use the script !
 I've written a python script (newModule.py) which should handle creation of a new module. Just run it, enter your module name and it should do all this silly legwork.
 
-The last two steps (6. require() your module from app.js and 7. include your directive in game page html) remain manual because there are additional, less tedious steps needed to fully integrate the module into the game. You should develop the module using your test html page first and then request integration on gitter; @7yl4r will help handle that kludgery.
+The last two steps (6. require() your module from app.js and 7. include your directive in game page html) remain manual because there are additional, less tedious steps needed to fully integrate the module into the game. You should develop the module using your test html page first and then request integration on gitter; @7yl4r will help handle that kludgery. This script should get your test page set up with boilerplate code in <1s.
 
 # Manual
 I'm leaving these instructions here for reference and also because they give some insight on what the script is doing.
