@@ -1,4 +1,5 @@
 This outlines how the game logic should work with regard to consumables and random event modifiers. (like food & health in The Oregon Trail) 
+These are the variables which we carry through the game to modify random events, "cost" of actions, resource-use per tick, and chance of success for various actions. 
 
 We need to pick out the best of these to make things simple for v1.0.0, then hopefully we can add more.
 
@@ -20,10 +21,15 @@ We need to pick out the best of these to make things simple for v1.0.0, then hop
 * fuel tanks
 
 ## starting options & modifiers
+### ship modifiers (kind of like # of oxen)
 * choose among rockets w/ different payloads (larger payloads cost more money). Then need to balance between your monetary budget and available supplies to take with you on the trip.
 * choose among rockets w/ different initial thrust-to-weight ratio. this modifies chances of effective maneuvers.
-* choose crew-mate types w/ modifiers
 * How protected are you from radiation? (you and your electronics; you get sick or solar flares break random things)
 * Quality of your spacecraft - probability of things breaking
 * Entertainment - increases payload, decreases psych (sanity) cost per tick
 * Quality communication to Earth - decreases psych (sanity) cost per tick, helps figure out maneuver node stuff
+
+### crew / player modifiers (like choosing banker/farmer/etc)
+Modifiers could be just for you, or each crew member could bring in modifiers.
+* personality types - rich, mentally unstable guy vs monk vs robot vs engineer
+* "species/race" - puny humans, homo evolutis, machine intelligences only
