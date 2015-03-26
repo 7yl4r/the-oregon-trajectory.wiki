@@ -1,4 +1,5 @@
-Game Design Documents
+#Nav
+## Game Design Documents
 * story: 
     * [the trajectory](https://github.com/7yl4r/the-oregon-trajectory/wiki/Trajectory-Plan), 
     * [locations](https://github.com/7yl4r/the-oregon-trajectory/wiki/Locations)
@@ -13,5 +14,5 @@ Game Design Documents
 * [sound design](https://github.com/7yl4r/the-oregon-trajectory/wiki/sound-design)
 * UI
 
-Dev 
+## Dev 
 * [game modules](https://github.com/7yl4r/the-oregon-trajectory/wiki/creating-a-game-module)
