@@ -10,10 +10,10 @@
 * [Something Bad (WAV)](https://drive.google.com/file/d/0B_iOF6BxaUI-TVlxVUhsVEZHVU0/view?usp=sharing)
 * [Something Neutral (WAV)](https://drive.google.com/file/d/0B_iOF6BxaUI-R3hlRUpvYXM0VFk/view?usp=sharing)
 * [Losing (WAV)](https://drive.google.com/file/d/0B_iOF6BxaUI-MEEwXzRSaFFFWmc/view?usp=sharing)
-* Winning
+* [Winning (WAV](https://drive.google.com/file/d/0B_iOF6BxaUI-ZEMwcVVhT1VUYWM/view?usp=sharing)
 
 ## Music
-* [Title scene theme](https://drive.google.com/file/d/0B_iOF6BxaUI-dm9KUkF1N2g5ZDg/view?usp=sharing)
+* [Title scene theme](https://drive.google.com/file/d/0B_iOF6BxaUI-Ym1NQm1WbHEtZjA/view?usp=sharing)
 
 ### Atmospheric music 
 perhaps several different iterations to be introduced in different environments or in different situations
