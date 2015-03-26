@@ -1,8 +1,15 @@
 Game Design Documents
-* story: [the trajectory](https://github.com/7yl4r/the-oregon-trajectory/wiki/Trajectory-Plan), [locations](https://github.com/7yl4r/the-oregon-trajectory/wiki/Locations)
-* [core gameplay](https://github.com/7yl4r/the-oregon-trajectory/wiki/gameplay,--resource-management,-event-modifiers,--starting-options), [random events](https://github.com/7yl4r/the-oregon-trajectory/wiki/random-events)
+* story: 
+    * [the trajectory](https://github.com/7yl4r/the-oregon-trajectory/wiki/Trajectory-Plan), 
+    * [locations](https://github.com/7yl4r/the-oregon-trajectory/wiki/Locations)
+* Gameplay
+    * [core gameplay](https://github.com/7yl4r/the-oregon-trajectory/wiki/gameplay,--resource-management,-event-modifiers,--starting-options)
+    * [random events](https://github.com/7yl4r/the-oregon-trajectory/wiki/random-events)
 * [Characters](https://github.com/7yl4r/the-oregon-trajectory/wiki/Characters)
-* art style: [backgrounds](https://github.com/7yl4r/the-oregon-trajectory/issues/20), [sprites](https://github.com/7yl4r/the-oregon-trajectory/issues/18), [location art](https://github.com/7yl4r/the-oregon-trajectory/issues/19)
+* art style: 
+    * [backgrounds](https://github.com/7yl4r/the-oregon-trajectory/issues/20), 
+    * [sprites](https://github.com/7yl4r/the-oregon-trajectory/issues/18), 
+    * [location art](https://github.com/7yl4r/the-oregon-trajectory/issues/19)
 * [sound design](https://github.com/7yl4r/the-oregon-trajectory/wiki/sound-design)
 * UI
 
