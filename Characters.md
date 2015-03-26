@@ -17,10 +17,11 @@ An overview of in-game characters
 
 ## the player
 Mostly the player is just represented by their ship. The ship _might_ be personalized based on the gameplay modifiers for that session. Some ideas on ship modifiers for the chemical rocket:
-1 & 2: Bigger/different colored flame
-3: Make spaceship green? or other colors
-5: Extended cab
-6: Mini satellite 
+
+* Bigger/different colored flame
+* Make spaceship green? or other colors
+* Extended cab
+* Mini satellite 
 
 ## The shopkeeps
 ...
