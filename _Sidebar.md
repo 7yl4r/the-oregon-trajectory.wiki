@@ -1,5 +1,5 @@
 #Nav
-## Game Design Documents
+## Game Design
 * story: 
     * [the trajectory](https://github.com/7yl4r/the-oregon-trajectory/wiki/Trajectory-Plan), 
     * [locations](https://github.com/7yl4r/the-oregon-trajectory/wiki/Locations)
