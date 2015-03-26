@@ -11,7 +11,7 @@ This is a list of locations & some details about them.
 ## Uranus (hand wave to arrive at L1 space station)
 
 ## Neptune (L1 space station)
-![station](http://imgur.com/MVGxwpc)
+![station](http://i.imgur.com/MVGxwpc.gif)
 station design inspired by Poseidon's spear shape
 
 moving section could represent an atmospheric collector scooping the upper atmosphere for methane/ammonia/water ices and then returning with payload
