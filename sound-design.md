@@ -25,9 +25,15 @@ These are additional non-critical sounds we can add for fun:
 * dialogue sound
 * shopkeeper greetings
 What do you need? [M1]()[M2](https://drive.google.com/file/d/0B_iOF6BxaUI-RUpvbGtkbmZ3cDg/view?usp=sharing)[F1]()[F2]()
+
 Stock up while you can [M1](https://drive.google.com/file/d/0B_iOF6BxaUI-RHZhZXZ4LXIzWW8/view?usp=sharing)[M2](https://drive.google.com/file/d/0B_iOF6BxaUI-ZGhUNl82ZWJVVkk/view?usp=sharing)[F1]()[F2]()
+
 Hey, what can I get for ya? [M1](https://drive.google.com/file/d/0B_iOF6BxaUI-RDdOU3g5b1JIMjg/view?usp=sharing)[M2](https://drive.google.com/file/d/0B_iOF6BxaUI-VlhnSjltVzBWQzA/view?usp=sharing)[F1]()[F2]()
+
 We've got everything you need [M1](https://drive.google.com/file/d/0B_iOF6BxaUI-T1U3YTlxZ0RlbUk/view?usp=sharing)[M2](https://drive.google.com/file/d/0B_iOF6BxaUI-dzVCeFVyM0pZLWs/view?usp=sharing)[F1]()[F2]()
+
 What do you want? [M1](https://drive.google.com/file/d/0B_iOF6BxaUI-TEhJUjFlcVFMdlk/view?usp=sharing)[M2]()[F1]()[F2]()
+
 Long road ahead, you'd better be prepared [M1](https://drive.google.com/file/d/0B_iOF6BxaUI-RWo4OU1ISWVfWlU/view?usp=sharing)[M2](https://drive.google.com/file/d/0B_iOF6BxaUI-eUFuaTlDdEdabGc/view?usp=sharing)[F1]()[F2]()
+
 * location-specific music/sound - each location has a unique "art" screen, why not have a unique soundscape as well. This might be a good place to tie in those [sounds of space](https://www.youtube.com/watch?v=-MmWeZHsQzs).  
