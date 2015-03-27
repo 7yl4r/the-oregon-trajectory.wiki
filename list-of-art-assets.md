@@ -3,8 +3,8 @@ Checklist of art assets:
 ## v1.0.0
 
 ### sprites
-* ~~sprite: ship~~
-* ~~sprite: space station~~
+* ~~ship~~
+* ~~space station~~
 
 ### background tiles
 * earth
@@ -29,7 +29,7 @@ Checklist of art assets:
 * Titan & approach to Station over Saturn (2nd layer)
 
 ### sprites
-* unique sprites for each location
+* unique sprites for each location (in progress)
 
 ### character art
 * unique character art for different shopkeeps at each location
