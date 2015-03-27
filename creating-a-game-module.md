@@ -1,7 +1,3 @@
-The game is divided into sections in the /ng-modules/ directory. I'm currently calling these game screen/section directives. These modules include models, views, and controls for each "unit" of gameplay. For demonstration purposes, the "main menu" is a gameplay module. 
-
-I know this sounds like things are way overcomplicated, but I think the benefit of being able to segment out game sections for development is worth it in this case, so hang in there and I think you'll learn to like it.
-
 # use the script !
 I've written a python script (newModule.py) which should handle creation of a new module. Just run it, enter your module name and it should do all this silly legwork.
 
