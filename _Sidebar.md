@@ -8,6 +8,7 @@
     * [random events](https://github.com/7yl4r/the-oregon-trajectory/wiki/random-events)
 * [Characters](https://github.com/7yl4r/the-oregon-trajectory/wiki/Characters)
 * art style: 
+    * [list of assets](https://github.com/7yl4r/the-oregon-trajectory/wiki/list-of-art-assets)
     * [backgrounds](https://github.com/7yl4r/the-oregon-trajectory/issues/20), 
     * [sprites](https://github.com/7yl4r/the-oregon-trajectory/issues/18), 
     * [location art](https://github.com/7yl4r/the-oregon-trajectory/issues/19)
