@@ -13,5 +13,6 @@ This is a list of "game modules", or different MVC groupings for various game sc
 
 ## add-on modules
 (extra fun for after v1.0.0)
-* splash menu - like a main menu but more fun
+* splash-menu - like a main menu but more fun
 * location-welcome: shows when you first enter a location; shows art, facts, etc
+* customize-ship: choose ship color/sprite/etc
