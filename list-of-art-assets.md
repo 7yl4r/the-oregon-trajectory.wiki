@@ -3,8 +3,8 @@ Checklist of art assets:
 ## v1.0.0
 
 ### sprites
-* sprite: ship
-* sprite: space station
+* ~~sprite: ship~~
+* ~~sprite: space station~~
 
 ### background tiles
 * earth
