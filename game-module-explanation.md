@@ -11,3 +11,22 @@ In order to debug a module without traversing the whole game to get there, you c
 ## how do modules transition to one another?
 The main controller will `show()` your module when another modules asks for it by name via an event. Likewise, in order for you to switch to another module, you do something like `$emit('switchToModule', 'main-menu')`
 
+## How do I get to the game data?
+To read from the "global" game you should use the "data" service inside the "game" module. To do this, add require('game') to your module's dependencies, and add "data" to your controller's list of services.
+
+Adding "game" module as dependency:
+```
+var app = angular.module('game-module-name', [
+    require('game'),
+    // other required modules here
+]);
+```
+
+Accessing the game.data service:
+```
+app.controller("oneOfMyModuleControllers", ['data', function(data){
+    console.log(data.shipHealth);
+}
+```
+
+The data attributes and other methods on the game class used by game.data are in `ng-modules/game.coffee`. Ideally, use methods of this class to do game-logic related computations.
