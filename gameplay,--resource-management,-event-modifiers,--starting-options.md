@@ -11,7 +11,6 @@ Resources are:
 
 starting modifiers:
 You're limited by the mass you can take on your ship initially, later you can trade what you take.
-* amount of radiation shielding (permanent, no trading later!) decreases chance of random health drops
 * amount of fuel - consumed in maneuvers, trade-able
 * rations - consumed constantly, trade-able
 
@@ -39,6 +38,7 @@ additional complexity to be added post-v1.0.0
 
 ## starting options & modifiers
 ### ship modifiers (kind of like # of oxen)
+* amount of radiation shielding (permanent, no trading later!) decreases chance of random health drops
 * choose among rockets w/ different payloads (larger payloads cost more money). Then need to balance between your monetary budget and available supplies to take with you on the trip.
 * choose among rockets w/ different initial thrust-to-weight ratio. this modifies chances of effective maneuvers.
 * How protected are you from radiation? (you and your electronics; you get sick or solar flares break random things)
