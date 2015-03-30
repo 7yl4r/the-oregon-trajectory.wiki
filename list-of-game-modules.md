@@ -1,17 +1,20 @@
 This is a list of "game modules", or different MVC groupings for various game screens and *short* descriptions of them. 
 
 ## v1.0.0 core
-### partially implemented
+NOTE: this may fall out of date, ask on gitter if you're interested in adopting a module module
+### under construction (lead dev in parentheses)
+* shop: the screen for buying things (@BrianErikson)
+* travel-screen: shows ship flying through solar system (@7yl4r)
+
+### partially implemented orphan modules (in need of love)
 * main-menu: options, about, press start to play, etc.
-* shop: the screen for buying things
-* travel-screen: shows ship flying through solar system
 * you-win: congrats & roll credits
 * game-over: you loser, you
 
-### unstarted
+### unborn modules in need of creation 
 * intro: welcome & backstory
 * maneuver-screen: for doing a maneuver node (like a river crossing)
-* random event modules
+* random event module(s)
 
 ## add-on modules
 (extra fun for after v1.0.0)
