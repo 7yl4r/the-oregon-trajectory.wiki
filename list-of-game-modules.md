@@ -6,7 +6,7 @@ NOTE: this may fall out of date, ask on gitter if you're interested in adopting 
 * shop: the screen for buying things (@BrianErikson)
 * travel-screen: shows ship flying through solar system (@7yl4r)
 
-### partially implemented orphan modules (in need of love)
+### abandoned orphan modules (in need of love)
 * main-menu: options, about, press start to play, etc.
 * you-win: congrats & roll credits
 * game-over: you loser, you
