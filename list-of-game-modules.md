@@ -11,7 +11,7 @@ NOTE: this may fall out of date, ask on gitter if you're interested in adopting 
 * you-win: congrats & roll credits
 * game-over: you loser, you
 
-### unborn modules in need of creation 
+### unborn modules (in need of creation) 
 * intro: welcome & backstory
 * maneuver-screen: for doing a maneuver node (like a river crossing)
 * random event module(s)
