@@ -6,6 +6,7 @@ This is a list of "game modules", or different MVC groupings for various game sc
 * shop: the screen for buying things
 * travel-screen: shows ship flying through solar system
 * you-win: congrats & roll credits
+* game-over: you loser, you
 
 ### unstarted
 * intro: welcome & backstory
