@@ -11,6 +11,7 @@ This is a list of "game modules", or different MVC groupings for various game sc
 ### unstarted
 * intro: welcome & backstory
 * maneuver-screen: for doing a maneuver node (like a river crossing)
+* random event modules
 
 ## add-on modules
 (extra fun for after v1.0.0)
