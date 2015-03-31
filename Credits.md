@@ -9,7 +9,7 @@ I think it will be best to list everyone along with a short summary of their lar
 Brian Erikson of [Bearikson Studios](https://www.facebook.com/beariksonstudios)
 
 * software design
-* head of the "shop" module
+* lead developer of the "shop" module
 
 [Jake Harrison](http://www.jakeharrisonmusic.com/)
 * sound design & production
