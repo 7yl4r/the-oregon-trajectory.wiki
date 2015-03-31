@@ -5,6 +5,7 @@ NOTE: this may fall out of date, ask on gitter if you're interested in adopting 
 ### under construction (lead dev in parentheses)
 * shop: the screen for buying things (@BrianErikson)
 * travel-screen: shows ship flying through solar system (@7yl4r)
+* maneuver-screen: for doing a maneuver node (like a river crossing) (@AshlynnInWonderland)
 
 ### abandoned orphan modules (in need of love)
 * main-menu: options, about, press start to play, etc.
@@ -13,7 +14,6 @@ NOTE: this may fall out of date, ask on gitter if you're interested in adopting 
 
 ### unborn modules (in need of creation) 
 * intro: welcome & backstory
-* maneuver-screen: for doing a maneuver node (like a river crossing)
 * random-event-??? module(s)
 * trade: module which offers and conducts trades 
 * station-hub: menu for the station offering options to trade, look around, rest, shop, etc
