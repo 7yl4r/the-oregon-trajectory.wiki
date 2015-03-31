@@ -1,6 +1,6 @@
 I want to make sure everyone involved gets appropriately credited for their work, so let's mock up what the end-game credits ought to include. If you've got a logo or website link included, if you think you absolutely deserve to get mentioned first, or if you just want to make sure your name isn't misspelled - let's figure this all out now using this wiki page. When added in-game, we'll do our best to stick to what we have here. 
 
-Please add yourself or edit the stub I've created! you don't have to use your real name, in fact, feel free to follow whatever format you'd most like to see.
+Please add yourself or edit the stub I've created! you don't have to use your real name, in fact, feel free to follow whatever format you'd most like to see. Don't shy away from images, videos, links, jokes, or whatever.
 
 I think it will be best to list everyone along with a short summary of their largest contributions. I'd also like to work some humor in where possible.
 
