@@ -14,7 +14,9 @@ NOTE: this may fall out of date, ask on gitter if you're interested in adopting 
 ### unborn modules (in need of creation) 
 * intro: welcome & backstory
 * maneuver-screen: for doing a maneuver node (like a river crossing)
-* random event module(s)
+* random-event-??? module(s)
+* trade: module which offers and conducts trades 
+* station-hub: menu for the station offering options to trade, look around, rest, shop, etc
 
 ## add-on modules
 (extra fun for after v1.0.0)
