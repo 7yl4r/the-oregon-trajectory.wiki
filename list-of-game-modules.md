@@ -1,7 +1,7 @@
 This is a list of "game modules", or different MVC groupings for various game screens and *short* descriptions of them. 
 
 ## v1.0.0 core
-NOTE: this may fall out of date, ask on gitter if you're interested in adopting a module module
+NOTE: this may fall out of date, ask on gitter if you're interested in adopting a module
 ### under construction (lead dev in parentheses)
 * shop: the screen for buying things (@BrianErikson)
 * travel-screen: shows ship flying through solar system (@7yl4r)
