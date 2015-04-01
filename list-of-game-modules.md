@@ -18,6 +18,7 @@ NOTE: this may fall out of date, ask on gitter if you're interested in adopting 
 * trade: module which offers and conducts trades 
 * station-hub: menu for the station offering options to trade, look around, rest, shop, etc
 * content-wrapper: this module wraps and handles the display of content html templates. It should include a "return to game" button at least...
+* out-of-fuel: this module handles you running out of fuel... options: wait for someone to come by, signal for help... others?
 
 ## add-on modules
 (extra fun for after v1.0.0)
