@@ -1,7 +1,7 @@
 # Trajectory Plan  
 The purpose of this page is to characterize the trajectory and how it is integrated into the game. The trajectory will leave from NASA KSC, Earth and arrive at a base on Pluto. Eventually, the game will comprise of 3 trajectories. Which trajectory is used is determined by which engine the player purchases at the start of the game. The options will be chemical, electrical, or solar sail. Only the chemical trajectory will be used for v1.0.
   
-The trajectories, for simplicity, will be treated as 2D and will be mapped from a bird's eye perspective of the solar system (see [here](http://i.imgur.com/owPzscY.png)).  
+The trajectories, for simplicity, will be treated as 2D and will be mapped from a bird's eye perspective of the solar system (see [here](http://i.imgur.com/ZEGio4D.png)).  
   
 There will also be maneuver nodes (similar to rivers in the original Oregon Trail). These will occur on approach to planets. See the maneuver node section for more detail.  
   
@@ -13,15 +13,15 @@ The baseline trajectory will fly by every planet between Earth and Pluto. The tr
  4. 1st Maneuver node, half way to Mars (determines quality of Mars approach)  
  5. Mars (hand wave to arrive at Phobos station)  
  6. Ceres (either orbital view or redneck asteroid miners?)  
- 7. Halley's Comet (TBD, depends on where it is)  
- 8. 2nd Maneuver node, half way to Jupiter (determines quality of Jupiter approach)  
- 9. Jupiter (hand wave to arrive at Europa Station)  
+ 7. 2nd Maneuver node, half way to Jupiter (determines quality of Jupiter approach)  
+ 8. Jupiter (hand wave to arrive at Europa Station)  
+ 9. Halley's Comet (Gather samples from the tail?)  
  10. 3rd Maneuver node, half way to Saturn (determines quality of Saturn approach)  
  11. Saturn (hand wave to arrive at Titan Station)  
- 12. 4th Maneuver node, half way to Uranus (determines quality of Uranus approach)  
- 13. Uranus (hand wave to arrive at L1 space station)  
- 14. 5th Maneuver node, half way to Neptune (determines quality of Neptune approach)  
- 15. Neptune (hand wave to arrive at L1 space station)  
+ 12. 4th Maneuver node, half way to Neptune (determines quality of Neptune approach)  
+ 13. Neptune (hand wave to arrive at L1 space station)  
+ 14. 5th Maneuver node, half way to Uranus (determines quality of Uranus approach)  
+ 15. Uranus (hand wave to arrive at L1 space station)  
  16. 6th Maneuver node, half way to Pluto (determines quality of Pluto approach)  
  17. Pluto (Land on base and win!)  
   
