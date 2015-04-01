@@ -6,6 +6,7 @@ The trajectories, for simplicity, will be treated as 2D and will be mapped from 
 There will also be maneuver nodes (similar to rivers in the original Oregon Trail). These will occur on approach to planets. See the maneuver node section for more detail.  
   
 ## Chemical Trajectory  
+![traj](http://i.imgur.com/ZEGio4D.png)
 The baseline trajectory will fly by every planet between Earth and Pluto. The trajectory will attempt to be as realistic as possible (even though we are already starting with the 2D assumption). The sequence of events shall be:  
  1. Earth (launchpad, KSC) 
  2. Earth ISS  
