@@ -5,7 +5,7 @@ locations to be included in the first version
 
 ## Earth (launchpad, KSC)
 This is the first location.
-## Lore
+### Lore
 The Kennedy Space Center served as one of NASA's primary launch sites since its construction as part of the Apollo manned Moon landing program.
 
 ### Background art 
