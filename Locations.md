@@ -1,12 +1,57 @@
 This is a list of locations & some details about them.
 
+# v1 locations
+locations to be included in the first version
+
 ## Earth (launchpad, KSC)
+This is the first location.
+## Lore
+The Kennedy Space Center served as one of NASA's primary launch sites since its construction as part of the Apollo manned Moon landing program.
+
+### Background art 
+could represent a launch, showing surface and clouds as the player ascends (to the right)
+
 ## Earth ISS
-## Moon (orbital view)
-## Mars (hand wave to arrive at Phobos station)
+### Lore
+The first modules of the International Space Station were placed in low-Earth orbit in 1998 and ...
+
+### background art
+Earth orbital view
+
+### sprite
+![iss-sprite](https://cloud.githubusercontent.com/assets/11733336/6996093/e2e34196-db36-11e4-8262-86d3519e99de.png)
+
+### sound
+ambient1
+
+## Moon 
+
+### Lore
+Moonbase Alpha was the largest manned facility on the Lunar surface since it's establishment in 2037. Serving primarily as a scientific outpost at first, the base experienced rapid growth as it became a major resupply hub for pioneers taking their first steps out into the solar system. 
+
+Location? underground? appearance? [read this wiki for ideas](https://en.wikipedia.org/wiki/Colonization_of_the_Moon)
+
+### background
+(orbital view)
+
+### sprite
+this is a surface base... so should the sprite be a surface base? or perhaps we are docking with an orbital station which is frequently resupplied by the surface base?
+
+## Mars
+(hand wave to arrive at Phobos station)?
+TODO
+
 ## Ceres (either orbital view or redneck asteroid miners?)
+TODO
+
 ## Halley's Comet (TBD, depends on where it is)
+TODO
+
 ## Jupiter (hand wave to arrive at Europa Station)
+TODO
+
+# post-v1 locations
+locations which may get included in later versions of the game
 ## Saturn (hand wave to arrive at Titan Station)
 ## Uranus (hand wave to arrive at L1 space station)
 
@@ -16,4 +61,4 @@ station design inspired by Poseidon's spear shape
 
 moving section could represent an atmospheric collector scooping the upper atmosphere for methane/ammonia/water ices and then returning with payload
 
-## Pluto (Land on base and win!)
+## Pluto
