@@ -17,8 +17,8 @@
 * [UI](https://github.com/7yl4r/the-oregon-trajectory/wiki/UI)
 
 ## Dev 
+* [getting started](https://github.com/7yl4r/the-oregon-trajectory/wiki/Getting-Started-Developing)
 * game modules
-    * [getting started](https://github.com/7yl4r/the-oregon-trajectory/wiki/Getting-Started-Developing)
     * [list of modules](https://github.com/7yl4r/the-oregon-trajectory/wiki/list-of-game-modules)
     * [game module documentation](https://github.com/7yl4r/the-oregon-trajectory/wiki/game-module-explanation)
     * [creating new game modules](https://github.com/7yl4r/the-oregon-trajectory/wiki/creating-a-game-module)
