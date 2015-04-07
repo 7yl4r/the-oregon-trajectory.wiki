@@ -18,8 +18,9 @@
 
 ## Dev 
 * game modules
-    * [overview](https://github.com/7yl4r/the-oregon-trajectory/wiki/game-module-explanation)
+    * [getting started](https://github.com/7yl4r/the-oregon-trajectory/wiki/Getting-Started-Developing)
     * [list of modules](https://github.com/7yl4r/the-oregon-trajectory/wiki/list-of-game-modules)
+    * [game module documentation](https://github.com/7yl4r/the-oregon-trajectory/wiki/game-module-explanation)
     * [creating new game modules](https://github.com/7yl4r/the-oregon-trajectory/wiki/creating-a-game-module)
 * [deployment](https://github.com/7yl4r/the-oregon-trajectory/wiki/deployment)
 
