@@ -41,8 +41,14 @@ this is a surface base... so should the sprite be a surface base? or perhaps we 
 (hand wave to arrive at Phobos station)?
 TODO
 
+### background
+![mars](http://i.imgur.com/l5qThXd.png)
+
 ## Ceres (either orbital view or redneck asteroid miners?)
 TODO
+
+### background
+![ceres](http://i.imgur.com/QOodBNH.png)
 
 ## Halley's Comet (TBD, depends on where it is)
 TODO
@@ -50,6 +56,9 @@ TODO
 ## Jupiter (hand wave to arrive at Europa Station)
 TODO
 
+### background
+![Jupiter](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/backgrounds/jupiter.png)
+![Europa](http://i.imgur.com/JHAf86V.png)
 # post-v1 locations
 locations which may get included in later versions of the game
 ## Saturn (hand wave to arrive at Titan Station)
