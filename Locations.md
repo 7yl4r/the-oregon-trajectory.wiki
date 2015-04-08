@@ -3,6 +3,15 @@ This is a list of locations & some details about them.
 # v1 locations
 locations to be included in the first version
 
+Launch->Moon Maneuver Node: 0.0015 AU (192200 km)
+Moon Maneuver Node - > Moon Rendezvous: 0.0015 AU (192200 km)
+Moon Rendezvous -> Mars Maneuver Node: 1.9608 AU (293,341,758 km)
+Mars Maneuver Node -> Mars Rendezvous: 1.9608 AU (293,341,758 km)
+Mars Rendezvous -> Ceres Maneuver Node: 1.6243 AU (242,993,682 km)
+Ceres Maneuver Node -> Ceres Rendezvous: 1.6243 AU (242,993,682 km)
+Ceres Rendezvous -> Europa Maneuver Node: 3.2486 AU (485,987,365 km)
+Europa Maneuver Node -> Europa Rendezvous: 3.2486 AU (485,987,365 km)
+
 ## Earth (launchpad, KSC)
 This is the first location.
 ### Lore
