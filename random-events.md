@@ -22,6 +22,12 @@ These events are likely to ruin your day and you will not go to space today.
 
 ## Implemented (in game)
 
+### asteroid encounter
+TODO
+
+### space-station encounter
+TODO
+
 ### space-debris encounter
 Player encounters debris and must decide what to do: 1) avoid 2) rendezvous 3) ignore. 
 
