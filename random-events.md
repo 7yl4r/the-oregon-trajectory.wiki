@@ -23,11 +23,17 @@ These events are likely to ruin your day and you will not go to space today.
 ## Implemented (in game)
 
 ### asteroid encounter
+asteroid encounters function like hunting in the oregon trail. The player will prospect, mine, and refine regolith in order to produce fuel (maybe money for now, and other resources later).
+
 ![ast](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/asteroids/0.png)
+
 TODO
 
 ### space-station encounter
+These stations act like trading posts, offering the player a trade (or a few). Though the trade can involve money, these do not act a shop; the player must take one of the proposals or leave. 
+
 ![station](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/randomStation/4.png)
+
 TODO
 
 ### space-debris encounter
