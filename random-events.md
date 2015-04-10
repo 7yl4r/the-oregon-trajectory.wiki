@@ -23,9 +23,11 @@ These events are likely to ruin your day and you will not go to space today.
 ## Implemented (in game)
 
 ### asteroid encounter
+![ast](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/asteroids/0.png)
 TODO
 
 ### space-station encounter
+![station](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/randomStation/4.png)
 TODO
 
 ### space-debris encounter
