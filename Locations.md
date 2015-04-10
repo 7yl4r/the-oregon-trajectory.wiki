@@ -35,6 +35,8 @@ These sprites need to be paired with locations!
 
 ![node-marker](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/trajectoryStuff/node1/node1.gif)
 
+![moon-station](https://cloud.githubusercontent.com/assets/11733336/7054036/5626197e-ddff-11e4-81fd-6734211d28b3.png)
+
 ===========================
 
 ## Earth (launchpad, KSC)
