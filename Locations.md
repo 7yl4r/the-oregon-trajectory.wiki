@@ -14,6 +14,28 @@ Ceres Rendezvous -> Europa Maneuver Node: 3.2486 AU (485,987,365 km)
 Europa Maneuver Node -> Europa Rendezvous: 3.2486 AU (485,987,365 km)
 ```
 
+=== UNASSIGNED SPRITES! ===
+These sprites need to be paired with locations!
+![building](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/building.png)
+
+![floating-building](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/building2.png)
+
+![ISSmarker](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/trajectoryStuff/ISSMarker/ISSMarker.gif)
+
+![neptune-marker](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/trajectoryStuff/NeptuneMarker/NeptuneMarker.gif)
+
+![pluto-marker](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/trajectoryStuff/PlutoMarker/PlutoMarker.gif)
+
+![random-marker](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/trajectoryStuff/RandomMarker/RandomMarker.png)
+
+![saturn-marker](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/trajectoryStuff/SaturnMarker/SaturnMarker.gif)
+
+![uranus-marker](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/trajectoryStuff/UranusMarker/UranusMarker.gif)
+
+![node-marker](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/trajectoryStuff/node1/node1.gif)
+
+===========================
+
 ## Earth (launchpad, KSC)
 This is the first location.
 ### Lore
