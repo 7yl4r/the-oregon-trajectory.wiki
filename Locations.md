@@ -16,7 +16,7 @@ Europa Maneuver Node -> Europa Rendezvous: 3.2486 AU (485,987,365 km)
 
 === UNASSIGNED SPRITES! ===
 
-These sprites need to be paired with locations!
+These sprites need to be paired with locations or [random events](https://github.com/7yl4r/the-oregon-trajectory/wiki/random-events)! Move them from here to wherever you think they fit best.
 ![building](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/building.png)
 
 ![floating-building](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/building2.png)
