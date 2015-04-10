@@ -3,7 +3,9 @@ The purpose of this page is to characterize the trajectory and how it is integra
   
 The trajectories, for simplicity, will be treated as 2D and will be mapped from a bird's eye perspective of the solar system (see [here](http://i.imgur.com/ZEGio4D.png)).  
   
-There will also be maneuver nodes (similar to rivers in the original Oregon Trail). These will occur on approach to planets. See the maneuver node section for more detail.  
+There will also be maneuver nodes (similar to rivers in the original Oregon Trail). These will occur on approach to planets. See the maneuver node section for more detail. 
+
+![traj](http://i.imgur.com/00onspp.png) 
   
 ## Main-belt Chemical trajectory
 The sequence of events shall be:  
