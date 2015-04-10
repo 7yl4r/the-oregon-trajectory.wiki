@@ -30,7 +30,7 @@ asteroid encounters function like hunting in the oregon trail. The player will p
 TODO
 
 ### space-station encounter
-These stations act like trading posts, offering the player a trade (or a few). Though the trade can involve money, these do not act a shop; the player must take one of the proposals or leave. 
+These stations act like trading posts, offering the player a trade (or a few). Though the trade can involve money, these do not act a shop; the player must take one of the proposals or leave. These proposals should probably involve offering food to the player because 1) the stations are large enough to have hydroponics setups, 2) we don't have any other logical way to get food to the player between shops.
 
 ![station](https://raw.githubusercontent.com/7yl4r/the-oregon-trajectory/master/assets/sprites/randomStation/4.png)
 
