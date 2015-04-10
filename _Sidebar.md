@@ -7,6 +7,7 @@
 * Gameplay
     * [core gameplay](https://github.com/7yl4r/the-oregon-trajectory/wiki/gameplay,--resource-management,-event-modifiers,--starting-options)
     * [random events](https://github.com/7yl4r/the-oregon-trajectory/wiki/random-events)
+    * [the map](https://github.com/7yl4r/the-oregon-trajectory/wiki/the-map)
 * [Characters](https://github.com/7yl4r/the-oregon-trajectory/wiki/Characters)
 * art style: 
     * [list of assets](https://github.com/7yl4r/the-oregon-trajectory/wiki/list-of-art-assets)
