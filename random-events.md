@@ -129,3 +129,6 @@ out the signal and continue on your way.
 ### Hubble Encounter
 ![hubble](https://cloud.githubusercontent.com/assets/11733336/7083534/c4da90aa-df28-11e4-8bfe-a1417606ec79.png)
 context: only when in Earth orbit
+### Maven Encounter:
+![Maven](http://i.imgur.com/NfTmXNL.png)
+context: only when in mars orbit
