@@ -80,6 +80,51 @@ The old technology is not much of use to you here, but there is a small amount o
 #### On Collision
 Plink! The crew falls silent, each wondering if they had imagined the sound. It is the sound of an astronaut's nightmare, the metallic ping as something... Clank! This time it was unmistakable, something has just struck your ship's hull. High velocity collisions can slice through ship hulls like butter. You have gotten very lucky this time though, it seems. The crew remains on edge for the next hour, but further inspection shows no damage to your ship.
 
+### Encounter 1: “Phantom Signal”
+
+As you speed towards your next destination, your radio picks up a faint
+rhythmic clicking.
+
+Your radio could just be picking up low level cosmic background radiation,
+but there’s a small chance that the signal could be coming from another
+ship or a cache of supplies.
+
+/
+
+During a routine maintenance stop, your crew notices a distant radio
+signal. It’s possible it’s just microwaves or cosmic background radiation,
+but it also could be something else - like a great opportunity to trade!
+
+Do you:
+
+(Option 1) Investigate the signal.
+
+(Outcome 1) It wasn’t background radiation at all – it’s a small ship.
+They’ve been trying to signal for help for almost a week. They give you all
+X food and X fuel in exchange for a ride to the next station.
+
+(Outcome 2) It was just background radiation, and you lost x fuel
+
+(Outcome 3) You found a ship, but it appears to have been abandoned long
+ago. You salvage x scrap, x fuel and x food.
+
+
+(Option 2) Change course to avoid the signal?
+
+(Outcome 1) You lose x fuel changing course, but steer clear of the signal.
+
+(Outcome 2) You lose x fuel changing course. While you could have used more
+supplies, the risk to the mission wasn’t worth it.
+
+
+(Option 3) Ignore the signal and continue on your current path?
+
+(Outcome 1) You decide to continue on your way without investigating the
+signal, but you always wonder what was out there.
+
+(Outcome 2) You and your crew decide that it’s not worth the risk checking
+out the signal and continue on your way.
+
 ## More:
 ### Hubble Encounter
 ![hubble](https://cloud.githubusercontent.com/assets/11733336/7083534/c4da90aa-df28-11e4-8bfe-a1417606ec79.png)
