@@ -23,10 +23,11 @@ JrodmanU
 AshlynnInWonderland
 * remover of extraneous spaces
 
-Ben (MrNubbin) ...
+Ben Asher
 * mission trajectory planner
-* space-science pope
 * writer
+* pretend coder
+* space-science pope
 
 Tylar (   |   [7yl4r](https://github.com/7yl4r)   |   ) Murray
 * king of the code monkeys
