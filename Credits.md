@@ -14,8 +14,10 @@ Brian Erikson of [Bearikson Studios](https://www.facebook.com/beariksonstudios)
 [Jake Harrison](http://www.jakeharrisonmusic.com/)
 * sound design & production
 
-Terpin
-* backing art 
+Sara "Terpin" of [The Fantastic World of Null](https://www.facebook.com/idrawcyberpunkthings)
+* lead environmental artist
+* asked if it would blend, paid the price
+* writer 
 
 JrodmanU
 * THE SPRITE MAN
