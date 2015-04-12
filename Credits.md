@@ -28,7 +28,7 @@ Ben (MrNubbin) ...
 * space-science pope
 * writer
 
-|   [7yl4r](https://github.com/7yl4r)   |
+Tylar (   |   [7yl4r](https://github.com/7yl4r)   |   ) Murray
 * king of the code monkeys
 * project manager
 
