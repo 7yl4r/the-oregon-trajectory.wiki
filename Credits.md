@@ -38,4 +38,8 @@ Tylar (   |   [7yl4r](https://github.com/7yl4r)   |   ) Murray
 [Geno Roupsky](https://github.com/groupsky)
 * coding ninja
 
+Anita (/akc2142) 
+*code monkey (you win/game over)
+*minion extraordinaire 
+*presenter
 
