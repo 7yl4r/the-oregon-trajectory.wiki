@@ -35,6 +35,7 @@ Tylar (   |   [7yl4r](https://github.com/7yl4r)   |   ) Murray
 * king of the code monkeys
 * project manager
 
-
+[Geno Roupsky](https://github.com/groupsky)
+* coding ninja
 
 
