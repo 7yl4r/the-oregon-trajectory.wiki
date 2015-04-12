@@ -28,8 +28,8 @@ Ben (MrNubbin) ...
 * space-science pope
 * writer
 
-7yl4r
-* lead developer
+|   [7yl4r](https://github.com/7yl4r)   |
+* king of the code monkeys
 * project manager
 
 
