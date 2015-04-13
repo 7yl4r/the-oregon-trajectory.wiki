@@ -77,6 +77,9 @@ this is a surface base... so should the sprite be a surface base? or perhaps we 
 (hand wave to arrive at Phobos station)?
 TODO
 
+![loc art](https://i.imgur.com/cqlkZSf.png)
+![sky](https://i.imgur.com/HvwlbE0.png)
+
 ### background
 ![mars](http://i.imgur.com/l5qThXd.png)
 
