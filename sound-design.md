@@ -14,6 +14,7 @@
 
 ## Music
 * [Title scene theme](https://drive.google.com/file/d/0B_iOF6BxaUI-Ym1NQm1WbHEtZjA/view?usp=sharing)
+* [Quieter version of the theme](https://drive.google.com/file/d/0B_iOF6BxaUI-eXN4cHNLaTQzc1E/view?usp=sharing)
 
 ### Atmospheric music 
 perhaps several different iterations to be introduced in different environments or in different situations
@@ -38,3 +39,5 @@ perhaps several different iterations to be introduced in different environments 
 
 ### location-specific music/sound  
  * each location has a unique "art" screen, why not have a unique soundscape as well. This might be a good place to tie in those [sounds of space](https://www.youtube.com/watch?v=-MmWeZHsQzs).  
+
+[Asteroids Game Music](https://drive.google.com/file/d/0B_iOF6BxaUI-QWhmenNXdEhNdEk/view?usp=sharing)
