@@ -40,4 +40,4 @@ perhaps several different iterations to be introduced in different environments 
 ### location-specific music/sound  
  * each location has a unique "art" screen, why not have a unique soundscape as well. This might be a good place to tie in those [sounds of space](https://www.youtube.com/watch?v=-MmWeZHsQzs).  
 
-[Asteroids Game Music](https://drive.google.com/file/d/0B_iOF6BxaUI-QWhmenNXdEhNdEk/view?usp=sharing)
+* [Asteroids Game Music](https://drive.google.com/file/d/0B_iOF6BxaUI-QWhmenNXdEhNdEk/view?usp=sharing)
