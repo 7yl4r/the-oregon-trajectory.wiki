@@ -14,7 +14,7 @@
     * Europa
 * Ships
     * J-R0D
-    * Orion mk3
+    * [Orion mk3](https://github.com/7yl4r/the-oregon-trajectory/wiki/Orion-mk3-Variant)
 * Trajectories
     * [SLS-Oregon](https://github.com/7yl4r/the-oregon-trajectory/wiki/SLS-Oregon-Trajectory)
  
