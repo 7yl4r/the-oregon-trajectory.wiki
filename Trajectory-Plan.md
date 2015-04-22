@@ -4,23 +4,9 @@ The purpose of this page is to characterize the trajectory and how it is integra
 The trajectories, for simplicity, will be treated as 2D and will be mapped from a bird's eye perspective of the solar system (see [here](http://i.imgur.com/ZEGio4D.png)).  
   
 There will also be maneuver nodes (similar to rivers in the original Oregon Trail). These will occur on approach to planets. See the maneuver node section for more detail. 
-
-![traj](http://i.imgur.com/00onspp.png) 
   
 ## Main-belt Chemical trajectory
-The sequence of events shall be:  
- 1. Earth (launchpad, KSC) 
- 2. Earth ISS  
- 3. Moon (orbital view)
- 4. 1st Maneuver node, half way to Mars (determines quality of Mars approach)  
- 5. Mars (hand wave to arrive at Phobos station)  
- 6. Ceres (either orbital view or redneck asteroid miners?)  
-
-## bonus science expedition
- 7. Maneuver node, half way to Jupiter (determines quality of Jupiter approach)  
- 8. Jupiter / Europa Station
- 9. Maneuver node back to Ceres
- 10. Ceres arrival  
+AKA, the [SLS-Oregon Trajectory](https://github.com/7yl4r/the-oregon-trajectory/wiki/SLS-Oregon-Trajectory)
 
 #POST V1 content below!!!
 ## Oort Chemical Trajectory  
