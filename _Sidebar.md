@@ -1,7 +1,7 @@
 #Nav
 ## The Game
 * Locations
-    * KSC, Earth
+    * [KSC, Earth](https://github.com/7yl4r/the-oregon-trajectory/wiki/KSC)
     * ISS, LEO
     * Moonbase Alpha, Moon
     * ...
