@@ -39,19 +39,6 @@ These sprites need to be paired with locations or [random events](https://github
 
 ===========================
 
-## Earth ISS
-### Lore
-The first modules of the International Space Station were placed in low-Earth orbit in 1998 and ...
-
-### background art
-Earth orbital view
-
-### sprite
-![iss-sprite](https://cloud.githubusercontent.com/assets/11733336/6996093/e2e34196-db36-11e4-8262-86d3519e99de.png)
-
-### sound
-ambient1
-
 ## Moon 
 
 ### Lore
