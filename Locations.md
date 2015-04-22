@@ -39,14 +39,6 @@ These sprites need to be paired with locations or [random events](https://github
 
 ===========================
 
-## Earth (launchpad, KSC)
-This is the first location.
-### Lore
-The Kennedy Space Center served as one of NASA's primary launch sites since its construction as part of the Apollo manned Moon landing program.
-
-### Background art 
-could represent a launch, showing surface and clouds as the player ascends (to the right)
-
 ## Earth ISS
 ### Lore
 The first modules of the International Space Station were placed in low-Earth orbit in 1998 and ...
