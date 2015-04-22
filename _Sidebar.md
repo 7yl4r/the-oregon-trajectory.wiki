@@ -6,7 +6,7 @@
     * Moonbase Alpha, Moon
     * ...
 * Planetary bodies
-    * Earth
+    * [Earth](https://github.com/7yl4r/the-oregon-trajectory/wiki/Earth)
     * Moon
     * Ceres
     * Mars
