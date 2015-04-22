@@ -15,7 +15,9 @@
 * Ships
     * J-R0D
     * Orion mk3
-
+* Trajectories
+    * [SLS-Oregon](https://github.com/7yl4r/the-oregon-trajectory/wiki/SLS-Oregon-Trajectory)
+ 
 ## Game Design
 * story: 
     * [the trajectory](https://github.com/7yl4r/the-oregon-trajectory/wiki/Trajectory-Plan), 
