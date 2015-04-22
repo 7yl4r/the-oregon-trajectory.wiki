@@ -1,4 +1,20 @@
 #Nav
+## The Game
+* Locations
+    * Kennedy Space Center (KSC), Earth
+    * International Space Station (ISS), LEO
+    * Moonbase Alpha, Moon
+    ...
+* Planetary bodies
+    * Earth
+    * Moon
+    * Ceres
+    * Mars
+    * Jupiter
+    * Europa
+* Ships
+    * J-R0D
+    * Orion mk3
 ## Game Design
 * story: 
     * [the trajectory](https://github.com/7yl4r/the-oregon-trajectory/wiki/Trajectory-Plan), 
