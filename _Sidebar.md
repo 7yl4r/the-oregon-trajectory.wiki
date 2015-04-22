@@ -1,10 +1,10 @@
 #Nav
 ## The Game
 * Locations
-    * Kennedy Space Center (KSC), Earth
-    * International Space Station (ISS), LEO
+    * KSC, Earth
+    * ISS, LEO
     * Moonbase Alpha, Moon
-    ...
+    * ...
 * Planetary bodies
     * Earth
     * Moon
