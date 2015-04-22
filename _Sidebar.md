@@ -2,7 +2,7 @@
 ## The Game
 * Locations
     * [KSC, Earth](https://github.com/7yl4r/the-oregon-trajectory/wiki/KSC)
-    * ISS, LEO
+    * [ISS, LEO](https://github.com/7yl4r/the-oregon-trajectory/wiki/ISS)
     * Moonbase Alpha, Moon
     * ...
 * Planetary bodies
