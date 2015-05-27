@@ -1,6 +1,9 @@
 # v2.0.0
 v2 should bring some _seriously_ fun gameplay to the table. We don't know what this is yet. Please insert your major feature pitches pros/cons below:
 
+## Further The-Oregon-Trail-ification
+This game is supposed to re-create The Oregon Trail, and we're not there yet. We NEED to implement all features of the original and not go outside that scope until we do. 
+
 ## MOAR EVENTS!
 Interesting, procedural gameplay is what makes games like this great. We want the player to feel like (s)he is playing through a captivating and unique story with every playthrough. Thus, we need to focus on adding more in-game events and making the existing ones more unique. This dev path includes improvements like [#107](https://github.com/7yl4r/the-oregon-trajectory/issues/107), procedural text generation, custom audio/visual art and lore for each location, different causes of death, more character depth for the crew, and basically all of [milestone 1.2](https://github.com/7yl4r/the-oregon-trajectory/milestones/v1.2%20:%20event-tastic) on steroids.
 
