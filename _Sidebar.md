@@ -22,6 +22,7 @@
     * [the trajectory](https://github.com/7yl4r/the-oregon-trajectory/wiki/Trajectory-Plan), 
     * [locations](https://github.com/7yl4r/the-oregon-trajectory/wiki/Locations)
     * [storyboard(s)](https://github.com/7yl4r/the-oregon-trajectory/wiki/storyboard)
+    * [content dump](https://github.com/7yl4r/the-oregon-trajectory/wiki/Content-Dump)
 * Gameplay
     * [core gameplay](https://github.com/7yl4r/the-oregon-trajectory/wiki/gameplay-design)
     * [random events](https://github.com/7yl4r/the-oregon-trajectory/wiki/random-events)
