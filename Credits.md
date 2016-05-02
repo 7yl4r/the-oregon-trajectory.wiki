@@ -36,3 +36,5 @@ Anita (/akc2142)
 * minion extraordinaire 
 * presenter @ NYC SpaceApps
 
+Sandie Webster
+* Welcome text adapted from ["Life on the Oregon Trail"](http://questgarden.com/59/28/0/071212144818/t-index.htm) under Creative Commons Attribution • Non-Commercial • Share-Alike license
